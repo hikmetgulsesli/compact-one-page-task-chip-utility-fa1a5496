@@ -1,0 +1,839 @@
+[
+  {
+    "screenId": "466343c357bc4e54886a94946cb6a5fb",
+    "screenTitle": "Empty and Error Recovery - Compact One Page Task Chip Utility",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "clearing filters",
+        "href": "#",
+        "line": 202
+      },
+      {
+        "type": "link",
+        "label": "Export JSON",
+        "href": "#",
+        "line": 241
+      },
+      {
+        "type": "link",
+        "label": "Clear Cache",
+        "href": "#",
+        "line": 242
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 243
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 195
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 199
+      },
+      {
+        "type": "button",
+        "label": "Create New Task",
+        "line": 204
+      },
+      {
+        "type": "button",
+        "label": "Report Issue",
+        "line": 225
+      },
+      {
+        "type": "button",
+        "label": "Retry Load",
+        "line": 228
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "clearing filters",
+        "href": "#",
+        "line": 202
+      },
+      {
+        "type": "link",
+        "label": "Export JSON",
+        "href": "#",
+        "line": 241
+      },
+      {
+        "type": "link",
+        "label": "Clear Cache",
+        "href": "#",
+        "line": 242
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 243
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "close",
+        "line": 195
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 199
+      },
+      {
+        "type": "button",
+        "label": "Create New Task",
+        "line": 204
+      },
+      {
+        "type": "button",
+        "label": "Report Issue",
+        "line": 225
+      },
+      {
+        "type": "button",
+        "label": "Retry Load",
+        "line": 228
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 9,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "1476df0a960944c189b89dc8c8c8ad41",
+    "screenTitle": "Settings and Preferences - Compact One Page Task Chip Utility",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 160
+      },
+      {
+        "type": "link",
+        "label": "Editor",
+        "href": "#",
+        "line": 164
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 169
+      },
+      {
+        "type": "link",
+        "label": "Export JSON",
+        "href": "#",
+        "line": 330
+      },
+      {
+        "type": "link",
+        "label": "Clear Cache",
+        "href": "#",
+        "line": 331
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 332
+      },
+      {
+        "type": "button",
+        "label": "New Filter",
+        "line": 263
+      },
+      {
+        "type": "button",
+        "label": "Edit",
+        "line": 279
+      },
+      {
+        "type": "button",
+        "label": "Delete",
+        "line": 280
+      },
+      {
+        "type": "button",
+        "label": "Edit",
+        "line": 287
+      },
+      {
+        "type": "button",
+        "label": "Delete",
+        "line": 288
+      },
+      {
+        "type": "button",
+        "label": "Edit",
+        "line": 295
+      },
+      {
+        "type": "button",
+        "label": "Delete",
+        "line": 296
+      },
+      {
+        "type": "button",
+        "label": "Clear Cache",
+        "line": 309
+      },
+      {
+        "type": "button",
+        "label": "Reset to Defaults",
+        "line": 317
+      },
+      {
+        "type": "button",
+        "label": "Save Preferences",
+        "line": 320
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 199
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 206
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 219
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 226
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 241
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 249
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 253
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 160
+      },
+      {
+        "type": "link",
+        "label": "Editor",
+        "href": "#",
+        "line": 164
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 169
+      },
+      {
+        "type": "link",
+        "label": "Export JSON",
+        "href": "#",
+        "line": 330
+      },
+      {
+        "type": "link",
+        "label": "Clear Cache",
+        "href": "#",
+        "line": 331
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 332
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "New Filter",
+        "line": 263
+      },
+      {
+        "type": "button",
+        "label": "Edit",
+        "line": 279
+      },
+      {
+        "type": "button",
+        "label": "Delete",
+        "line": 280
+      },
+      {
+        "type": "button",
+        "label": "Edit",
+        "line": 287
+      },
+      {
+        "type": "button",
+        "label": "Delete",
+        "line": 288
+      },
+      {
+        "type": "button",
+        "label": "Edit",
+        "line": 295
+      },
+      {
+        "type": "button",
+        "label": "Delete",
+        "line": 296
+      },
+      {
+        "type": "button",
+        "label": "Clear Cache",
+        "line": 309
+      },
+      {
+        "type": "button",
+        "label": "Reset to Defaults",
+        "line": 317
+      },
+      {
+        "type": "button",
+        "label": "Save Preferences",
+        "line": 320
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 199
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 206
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 219
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 226
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 241
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 249
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 253
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 23,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "532c5edb61564c999a15e256fc08f770",
+    "screenTitle": "Short Operations - Compact One Page Task Chip Utility",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "Editor",
+        "href": "#",
+        "line": 154
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 158
+      },
+      {
+        "type": "link",
+        "label": "Export JSON",
+        "href": "#",
+        "line": 333
+      },
+      {
+        "type": "link",
+        "label": "Clear Cache",
+        "href": "#",
+        "line": 334
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 335
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 134
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 137
+      },
+      {
+        "type": "button",
+        "label": "Create Task",
+        "line": 172
+      },
+      {
+        "type": "button",
+        "label": "Status: Active",
+        "line": 208
+      },
+      {
+        "type": "button",
+        "label": "Priority: High",
+        "line": 211
+      },
+      {
+        "type": "button",
+        "label": "filter_list",
+        "line": 215
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 230
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 244
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 258
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 272
+      },
+      {
+        "type": "button",
+        "label": "open_in_new",
+        "line": 287
+      },
+      {
+        "type": "button",
+        "label": "send",
+        "line": 321
+      },
+      {
+        "type": "input",
+        "label": "Search tasks... (Cmd+K)",
+        "inputType": "text",
+        "placeholder": "Search tasks... (Cmd+K)",
+        "line": 130
+      },
+      {
+        "type": "input",
+        "label": "Add quick note...",
+        "inputType": "text",
+        "placeholder": "Add quick note...",
+        "line": 320
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "Editor",
+        "href": "#",
+        "line": 154
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 158
+      },
+      {
+        "type": "link",
+        "label": "Export JSON",
+        "href": "#",
+        "line": 333
+      },
+      {
+        "type": "link",
+        "label": "Clear Cache",
+        "href": "#",
+        "line": 334
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 335
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 134
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 137
+      },
+      {
+        "type": "button",
+        "label": "Create Task",
+        "line": 172
+      },
+      {
+        "type": "button",
+        "label": "Status: Active",
+        "line": 208
+      },
+      {
+        "type": "button",
+        "label": "Priority: High",
+        "line": 211
+      },
+      {
+        "type": "button",
+        "label": "filter_list",
+        "line": 215
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 230
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 244
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 258
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 272
+      },
+      {
+        "type": "button",
+        "label": "open_in_new",
+        "line": 287
+      },
+      {
+        "type": "button",
+        "label": "send",
+        "line": 321
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search tasks... (Cmd+K)",
+        "inputType": "text",
+        "placeholder": "Search tasks... (Cmd+K)",
+        "line": 130
+      },
+      {
+        "type": "input",
+        "label": "Add quick note...",
+        "inputType": "text",
+        "placeholder": "Add quick note...",
+        "line": 320
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 20,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "d65414699450495dbbff9bd3946f329c",
+    "screenTitle": "Short Editor - Compact One Page Task Chip Utility",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 161
+      },
+      {
+        "type": "link",
+        "label": "Editor",
+        "href": "#",
+        "line": 166
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 171
+      },
+      {
+        "type": "link",
+        "label": "Export JSON",
+        "href": "#",
+        "line": 300
+      },
+      {
+        "type": "link",
+        "label": "Clear Cache",
+        "href": "#",
+        "line": 301
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 302
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 143
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 146
+      },
+      {
+        "type": "button",
+        "label": "Active",
+        "line": 216
+      },
+      {
+        "type": "button",
+        "label": "Done",
+        "line": 217
+      },
+      {
+        "type": "button",
+        "label": "Archive",
+        "line": 218
+      },
+      {
+        "type": "button",
+        "label": "Cancel",
+        "line": 242
+      },
+      {
+        "type": "button",
+        "label": "Record",
+        "line": 245
+      },
+      {
+        "type": "input",
+        "label": "Search tasks... (Cmd+K)",
+        "inputType": "text",
+        "placeholder": "Search tasks... (Cmd+K)",
+        "line": 135
+      },
+      {
+        "type": "input",
+        "label": "e.g., Update database schema",
+        "inputType": "text",
+        "placeholder": "e.g., Update database schema",
+        "line": 204
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 225
+      },
+      {
+        "type": "input",
+        "label": "Additional context or execution details...",
+        "inputType": "textarea",
+        "placeholder": "Additional context or execution details...",
+        "line": 237
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 161
+      },
+      {
+        "type": "link",
+        "label": "Editor",
+        "href": "#",
+        "line": 166
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 171
+      },
+      {
+        "type": "link",
+        "label": "Export JSON",
+        "href": "#",
+        "line": 300
+      },
+      {
+        "type": "link",
+        "label": "Clear Cache",
+        "href": "#",
+        "line": 301
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 302
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 143
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 146
+      },
+      {
+        "type": "button",
+        "label": "Active",
+        "line": 216
+      },
+      {
+        "type": "button",
+        "label": "Done",
+        "line": 217
+      },
+      {
+        "type": "button",
+        "label": "Archive",
+        "line": 218
+      },
+      {
+        "type": "button",
+        "label": "Cancel",
+        "line": 242
+      },
+      {
+        "type": "button",
+        "label": "Record",
+        "line": 245
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search tasks... (Cmd+K)",
+        "inputType": "text",
+        "placeholder": "Search tasks... (Cmd+K)",
+        "line": 135
+      },
+      {
+        "type": "input",
+        "label": "e.g., Update database schema",
+        "inputType": "text",
+        "placeholder": "e.g., Update database schema",
+        "line": 204
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 225
+      },
+      {
+        "type": "input",
+        "label": "Additional context or execution details...",
+        "inputType": "textarea",
+        "placeholder": "Additional context or execution details...",
+        "line": 237
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 17,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  }
+]
