@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TaskChip Utility - Short Editor</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#c4d2ff",
+                    "surface-bright": "#faf8ff",
+                    "on-surface-variant": "#434654",
+                    "tertiary-container": "#a33500",
+                    "secondary-fixed-dim": "#bbc7de",
+                    "surface-container-low": "#f3f3fd",
+                    "surface-container": "#ededf8",
+                    "on-background": "#191b23",
+                    "surface-container-highest": "#e1e2ec",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed-variant": "#0040a2",
+                    "on-secondary-fixed": "#101c2d",
+                    "primary-fixed": "#dae2ff",
+                    "on-secondary-container": "#576377",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#b2c5ff",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#380d00",
+                    "surface-dim": "#d9d9e4",
+                    "on-primary-fixed": "#001848",
+                    "surface": "#faf8ff",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#7b2600",
+                    "on-surface": "#191b23",
+                    "primary-container": "#0052cc",
+                    "error": "#ba1a1a",
+                    "secondary": "#535f73",
+                    "inverse-surface": "#2e3038",
+                    "primary": "#003d9b",
+                    "tertiary-fixed-dim": "#ffb59b",
+                    "surface-tint": "#0c56d0",
+                    "outline": "#737685",
+                    "secondary-fixed": "#d7e3fb",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#3b475b",
+                    "surface-variant": "#e1e2ec",
+                    "inverse-on-surface": "#f0f0fb",
+                    "secondary-container": "#d4e0f8",
+                    "outline-variant": "#c3c6d6",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#ffc6b2",
+                    "on-tertiary-fixed-variant": "#812800",
+                    "background": "#faf8ff",
+                    "surface-container-high": "#e7e7f2",
+                    "tertiary-fixed": "#ffdbcf",
+                    "inverse-primary": "#b2c5ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "xl": "24px",
+                    "lg": "16px",
+                    "xs": "4px",
+                    "md": "12px",
+                    "base": "4px",
+                    "sm": "8px",
+                    "gutter": "12px",
+                    "margin": "16px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "mono-sm": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-md": ["18px", {"lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-sm": ["11px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                    "mono-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom scrollbar for high-density tables/lists */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #faf8ff; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #e1e2ec; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #c3c6d6; 
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md h-screen overflow-hidden flex flex-col">
+<!-- TopNavBar (Shared Component) -->
+<nav class="bg-surface fixed top-0 left-0 w-full z-50 flex items-center h-[48px] px-margin gap-xl border-b border-outline-variant flat no shadows">
+<!-- Search Bar (on_left) -->
+<div class="flex items-center gap-sm bg-surface-container-low border border-outline-variant rounded h-[32px] px-sm w-[240px] focus-within:ring-2 focus-within:ring-primary-container focus-within:border-transparent transition-all">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">search</span>
+<input class="bg-transparent border-none outline-none font-body-sm w-full p-0 text-on-surface placeholder:text-on-surface-variant focus:ring-0" placeholder="Search tasks... (Cmd+K)" type="text"/>
+</div>
+<!-- Brand Logo -->
+<div class="font-headline-md text-headline-md font-bold text-primary flex-1 flex items-center justify-center">
+            TaskChip Utility
+        </div>
+<!-- Trailing Icon Actions -->
+<div class="flex items-center gap-md">
+<button class="h-8 w-8 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors rounded cursor-pointer active:opacity-80">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+<button class="h-8 w-8 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors rounded cursor-pointer active:opacity-80 relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-[6px] right-[6px] w-[6px] h-[6px] bg-error rounded-full"></span>
+</button>
+</div>
+</nav>
+<!-- Main Layout Container -->
+<div class="flex flex-1 pt-[48px] pb-[32px]">
+<!-- SideNavBar (Shared Component) -->
+<aside class="bg-surface-container-low fixed left-0 top-[48px] h-[calc(100vh-48px-32px)] w-[240px] border-r border-outline-variant flex flex-col py-md px-sm gap-xs flat no shadows overflow-y-auto">
+<div class="mb-sm px-sm">
+<h2 class="font-headline-lg text-[16px] leading-[24px] font-bold text-primary">Operations Console</h2>
+<p class="font-label-sm text-on-surface-variant">v1.0.4</p>
+</div>
+<!-- Inactive Tab -->
+<a class="flex items-center gap-sm px-sm py-sm text-on-surface-variant hover:bg-surface-container-highest transition-all duration-150 ease-in-out rounded" href="#">
+<span class="material-symbols-outlined text-[20px]">list_alt</span>
+<span class="font-label-md text-label-md">Operations</span>
+</a>
+<!-- Active Tab (Editor) -->
+<a class="flex items-center gap-sm px-sm py-sm bg-secondary-container text-on-secondary-container rounded-lg transition-all duration-150 ease-in-out hover:bg-surface-container-high" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">edit_note</span>
+<span class="font-label-md text-label-md">Editor</span>
+</a>
+<!-- Inactive Tab -->
+<a class="flex items-center gap-sm px-sm py-sm text-on-surface-variant hover:bg-surface-container-highest transition-all duration-150 ease-in-out rounded" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-[240px] flex-1 overflow-y-auto bg-background p-xl">
+<div class="max-w-[1024px] mx-auto flex flex-col gap-lg">
+<!-- Page Header -->
+<header class="flex items-center justify-between border-b border-outline-variant pb-md">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-on-background">Short Editor</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-xs">Compact One Page Task Chip Utility</p>
+</div>
+<div class="flex items-center gap-xs px-sm py-[4px] bg-surface-variant rounded border border-outline-variant">
+<span class="material-symbols-outlined text-[14px] text-secondary">radio_button_unchecked</span>
+<span class="font-label-sm text-secondary">Unsaved Changes</span>
+</div>
+</header>
+<!-- Editor Grid -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Form Area (Left) -->
+<div class="col-span-12 lg:col-span-8 bg-surface border border-outline-variant rounded flex flex-col">
+<div class="p-md border-b border-outline-variant bg-surface-bright rounded-t">
+<h3 class="font-label-md text-on-background">Task Details</h3>
+</div>
+<div class="p-md flex flex-col gap-md flex-1">
+<!-- Task Title -->
+<div>
+<label class="flex justify-between items-center mb-xs" for="task-title">
+<span class="font-label-md text-on-surface">Task Title <span class="text-error">*</span></span>
+<span class="font-label-sm text-on-surface-variant">0/60</span>
+</label>
+<input class="w-full h-[32px] px-sm bg-surface border border-error rounded font-body-sm text-on-background focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-transparent transition-shadow" id="task-title" placeholder="e.g., Update database schema" type="text" value=""/>
+<p class="font-label-sm text-error mt-xs flex items-center gap-[2px]">
+<span class="material-symbols-outlined text-[12px]">error</span>
+                                    Title cannot be empty
+                                </p>
+</div>
+<!-- Row: Status & Priority -->
+<div class="grid grid-cols-2 gap-gutter">
+<!-- Status -->
+<div>
+<label class="block font-label-md text-on-surface mb-xs">Status</label>
+<div class="flex bg-surface-container-low border border-outline-variant rounded p-[2px]">
+<button class="flex-1 h-[26px] bg-surface shadow-sm rounded font-label-sm text-on-surface flex items-center justify-center">Active</button>
+<button class="flex-1 h-[26px] text-on-surface-variant font-label-sm flex items-center justify-center hover:bg-surface-container-highest rounded transition-colors">Done</button>
+<button class="flex-1 h-[26px] text-on-surface-variant font-label-sm flex items-center justify-center hover:bg-surface-container-highest rounded transition-colors">Archive</button>
+</div>
+</div>
+<!-- Priority -->
+<div>
+<label class="block font-label-md text-on-surface mb-xs">Priority</label>
+<div class="relative">
+<select class="w-full h-[32px] pl-sm pr-md bg-surface border border-outline-variant rounded font-body-sm text-on-background appearance-none focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-transparent transition-shadow">
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+</select>
+<span class="material-symbols-outlined absolute right-sm top-1/2 -translate-y-1/2 text-[16px] text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Notes -->
+<div class="flex-1 flex flex-col">
+<label class="block font-label-md text-on-surface mb-xs" for="task-notes">Notes <span class="font-label-sm text-on-surface-variant font-normal">(Optional)</span></label>
+<textarea class="w-full flex-1 min-h-[120px] p-sm bg-surface border border-outline-variant rounded font-body-sm text-on-background resize-none focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-transparent transition-shadow" id="task-notes" placeholder="Additional context or execution details..."></textarea>
+</div>
+</div>
+<!-- Actions Footer -->
+<div class="p-md border-t border-outline-variant bg-surface-bright flex justify-end gap-sm rounded-b">
+<button class="h-[32px] px-md bg-transparent border border-outline-variant text-on-surface-variant font-label-md rounded hover:bg-surface-container-lowest transition-colors">
+                                Cancel
+                            </button>
+<button class="h-[32px] px-md bg-primary-container text-on-primary-container font-label-md rounded hover:opacity-90 transition-opacity shadow-sm flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">save</span>
+                                Save Record
+                            </button>
+</div>
+</div>
+<!-- Side Panel (Preview & Meta) -->
+<div class="col-span-12 lg:col-span-4 flex flex-col gap-md">
+<!-- Preview Card -->
+<div class="bg-surface border border-outline-variant rounded flex flex-col">
+<div class="p-md border-b border-outline-variant bg-surface-bright rounded-t flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">visibility</span>
+<h3 class="font-label-md text-on-background">Live Preview</h3>
+</div>
+<div class="p-md flex justify-center bg-surface-container-lowest min-h-[120px] items-center">
+<!-- Task Chip Component -->
+<div class="bg-surface border border-outline-variant w-[200px] h-[48px] relative rounded shadow-sm hover:shadow-md transition-shadow cursor-default flex items-center overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-[4px] bg-error"></div> <!-- Status Bar indicating Error/Required state currently -->
+<div class="pl-[12px] pr-xs py-xs flex flex-col justify-center w-full">
+<div class="font-label-md text-on-surface truncate text-error">Empty Title</div>
+<div class="font-body-sm text-[10px] leading-[12px] text-on-surface-variant mt-[2px] flex justify-between items-center">
+<span>Active</span>
+<span class="flex items-center gap-[2px]"><span class="material-symbols-outlined text-[10px] text-error">keyboard_double_arrow_up</span> High</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Meta Info Bento -->
+<div class="bg-surface-container-low border border-outline-variant rounded p-md flex flex-col gap-sm">
+<h4 class="font-label-sm text-on-surface-variant uppercase tracking-wider">Metadata</h4>
+<div class="flex justify-between items-center border-b border-outline-variant pb-xs">
+<span class="font-body-sm text-on-surface-variant">Created</span>
+<span class="font-mono-sm text-on-surface">--</span>
+</div>
+<div class="flex justify-between items-center border-b border-outline-variant pb-xs">
+<span class="font-body-sm text-on-surface-variant">Author</span>
+<span class="font-mono-sm text-on-surface">Current User</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-sm text-on-surface-variant">Chip ID</span>
+<span class="font-mono-sm text-on-surface">Pending</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-lowest fixed bottom-0 left-0 w-full h-[32px] border-t border-outline-variant flex justify-between items-center px-margin z-50 flat no shadows cursor-default">
+<div class="font-label-md text-label-md text-on-background">
+            System Health: Operational
+        </div>
+<div class="flex gap-md font-mono-sm text-mono-sm">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Export JSON</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Clear Cache</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Logs</a>
+</div>
+</footer>
+</body></html>

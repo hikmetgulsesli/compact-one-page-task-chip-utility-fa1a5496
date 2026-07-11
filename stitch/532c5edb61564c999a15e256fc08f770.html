@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Short Operations - Compact One Page Task Chip Utility</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom scrollbar for dense feeling */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c3c6d6; 
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #737685; 
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#c4d2ff",
+                        "surface-bright": "#faf8ff",
+                        "on-surface-variant": "#434654",
+                        "tertiary-container": "#a33500",
+                        "secondary-fixed-dim": "#bbc7de",
+                        "surface-container-low": "#f3f3fd",
+                        "surface-container": "#ededf8",
+                        "on-background": "#191b23",
+                        "surface-container-highest": "#e1e2ec",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#0040a2",
+                        "on-secondary-fixed": "#101c2d",
+                        "primary-fixed": "#dae2ff",
+                        "on-secondary-container": "#576377",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#380d00",
+                        "surface-dim": "#d9d9e4",
+                        "on-primary-fixed": "#001848",
+                        "surface": "#faf8ff",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#7b2600",
+                        "on-surface": "#191b23",
+                        "primary-container": "#0052cc", /* Used as Primary action color per spec */
+                        "error": "#ba1a1a",
+                        "secondary": "#535f73",
+                        "inverse-surface": "#2e3038",
+                        "primary": "#003d9b",
+                        "tertiary-fixed-dim": "#ffb59b",
+                        "surface-tint": "#0c56d0",
+                        "outline": "#737685",
+                        "secondary-fixed": "#d7e3fb",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#3b475b",
+                        "surface-variant": "#e1e2ec",
+                        "inverse-on-surface": "#f0f0fb",
+                        "secondary-container": "#d4e0f8",
+                        "outline-variant": "#c3c6d6",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#ffc6b2",
+                        "on-tertiary-fixed-variant": "#812800",
+                        "background": "#faf8ff",
+                        "surface-container-high": "#e7e7f2",
+                        "tertiary-fixed": "#ffdbcf",
+                        "inverse-primary": "#b2c5ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "24px",
+                        "lg": "16px",
+                        "xs": "4px",
+                        "md": "12px",
+                        "base": "4px",
+                        "sm": "8px",
+                        "gutter": "12px",
+                        "margin": "16px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "mono-sm": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+                        "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+                        "mono-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface-container-low text-on-surface antialiased overflow-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex items-center h-12 px-margin gap-xl bg-surface border-b border-outline-variant flat no shadows">
+<div class="font-headline-md text-headline-md font-bold text-primary">TaskChip Utility</div>
+<div class="flex items-center gap-xs bg-surface-container h-8 px-sm rounded border border-outline-variant focus-within:border-primary-container transition-colors w-[280px]">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">search</span>
+<input class="bg-transparent border-none p-0 focus:ring-0 text-body-sm font-body-sm text-on-surface w-full placeholder:text-outline" placeholder="Search tasks... (Cmd+K)" type="text"/>
+</div>
+<div class="flex-1"></div>
+<div class="flex items-center gap-xs">
+<button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-container-highest transition-colors cursor-pointer text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-container-highest transition-colors cursor-pointer text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">account_circle</span>
+</button>
+</div>
+</nav>
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-12 h-[calc(100vh-3rem)] w-[240px] flex flex-col py-md px-sm gap-xs bg-surface-container-low border-r border-outline-variant flat no shadows z-40">
+<div class="px-sm mb-md">
+<h2 class="font-headline-lg text-headline-lg text-primary truncate">Operations Console</h2>
+<div class="font-label-md text-label-md text-on-surface-variant mt-xs">v1.0.4</div>
+</div>
+<!-- Active Nav Item -->
+<a class="bg-secondary-container text-on-secondary-container rounded-lg p-sm flex items-center gap-sm transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[20px]">list_alt</span>
+<span class="font-label-md text-label-md">Operations</span>
+</a>
+<!-- Inactive Nav Items -->
+<a class="text-on-surface-variant hover:bg-surface-container-highest rounded-lg p-sm flex items-center gap-sm transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[20px]">edit_note</span>
+<span class="font-label-md text-label-md">Editor</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-container-highest rounded-lg p-sm flex items-center gap-sm transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+</aside>
+<!-- Main Canvas -->
+<main class="ml-[240px] mt-[48px] h-[calc(100vh-48px-32px)] overflow-y-auto bg-surface-container-lowest relative pb-lg">
+<div class="max-w-[1440px] mx-auto w-full p-margin flex flex-col gap-lg h-full">
+<!-- Page Header -->
+<header class="flex justify-between items-center shrink-0">
+<div>
+<h1 class="font-headline-md text-headline-md text-on-surface">Live Operations Stream</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-xs">Managing real-time processing queues and active handlers.</p>
+</div>
+<button class="h-[32px] px-md bg-primary-container text-on-primary font-label-md text-label-md rounded flex items-center gap-xs hover:bg-primary transition-colors focus:ring-2 focus:ring-primary-fixed focus:outline-none">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                    Create Task
+                </button>
+</header>
+<!-- Metrics Bento Row -->
+<div class="grid grid-cols-12 gap-gutter shrink-0">
+<div class="col-span-4 bg-surface border border-outline-variant rounded p-sm flex flex-col justify-between h-[80px]">
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Active Processors</div>
+<div class="flex items-end justify-between">
+<span class="font-headline-lg text-headline-lg text-on-surface">1,492</span>
+<span class="font-label-md text-label-md text-primary">+12%</span>
+</div>
+</div>
+<div class="col-span-4 bg-surface border border-outline-variant rounded p-sm flex flex-col justify-between h-[80px]">
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Completed (24h)</div>
+<div class="flex items-end justify-between">
+<span class="font-headline-lg text-headline-lg text-on-surface">8,044</span>
+<span class="font-label-md text-label-md text-surface-tint">Stable</span>
+</div>
+</div>
+<div class="col-span-4 bg-surface border border-outline-variant rounded p-sm flex flex-col justify-between h-[80px]">
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Archived / Stale</div>
+<div class="flex items-end justify-between">
+<span class="font-headline-lg text-headline-lg text-on-surface">342</span>
+<span class="font-label-md text-label-md text-error">-5%</span>
+</div>
+</div>
+</div>
+<!-- Workspace Grid -->
+<div class="grid grid-cols-12 gap-gutter flex-1 min-h-0">
+<!-- Left Column: Task List -->
+<div class="col-span-8 flex flex-col h-full bg-surface border border-outline-variant rounded">
+<!-- Filter Bar -->
+<div class="h-[40px] border-b border-outline-variant px-sm flex items-center gap-sm bg-surface-container-lowest shrink-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant mr-xs">FILTERS:</span>
+<button class="px-sm py-xs bg-surface-container-highest border border-outline-variant rounded font-label-sm text-label-sm text-on-surface flex items-center gap-xs">
+                            Status: Active <span class="material-symbols-outlined text-[14px]">arrow_drop_down</span>
+</button>
+<button class="px-sm py-xs bg-transparent border border-transparent hover:bg-surface-container-low rounded font-label-sm text-label-sm text-on-surface-variant flex items-center gap-xs">
+                            Priority: High <span class="material-symbols-outlined text-[14px]">arrow_drop_down</span>
+</button>
+<div class="flex-1"></div>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+</button>
+</div>
+<!-- Dense List -->
+<div class="flex-1 overflow-y-auto p-base flex flex-col gap-[2px]">
+<!-- Task Chip Item 1 (Selected) -->
+<div class="relative bg-surface-container border border-primary-container rounded flex items-center h-[36px] px-sm cursor-pointer hover:bg-surface-container-high transition-colors group">
+<div class="absolute left-0 top-0 bottom-0 w-[4px] bg-tertiary-container rounded-l"></div>
+<div class="flex-1 flex items-center gap-md ml-xs">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant w-[80px]">TSK-0921</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate font-medium">Re-index primary Elasticsearch cluster shards</span>
+</div>
+<div class="flex items-center gap-md opacity-100">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">10:42 AM</span>
+<button class="text-primary hover:text-primary-container flex items-center">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Task Chip Item 2 -->
+<div class="relative bg-surface border border-outline-variant rounded flex items-center h-[36px] px-sm cursor-pointer hover:bg-surface-container-low transition-colors group">
+<div class="absolute left-0 top-0 bottom-0 w-[4px] bg-surface-tint rounded-l"></div>
+<div class="flex-1 flex items-center gap-md ml-xs">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant w-[80px]">TSK-0920</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Update localization strings for v2.1 release</span>
+</div>
+<div class="flex items-center gap-md opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">09:15 AM</span>
+<button class="text-primary hover:text-primary-container flex items-center">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Task Chip Item 3 -->
+<div class="relative bg-surface border border-outline-variant rounded flex items-center h-[36px] px-sm cursor-pointer hover:bg-surface-container-low transition-colors group">
+<div class="absolute left-0 top-0 bottom-0 w-[4px] bg-error rounded-l"></div>
+<div class="flex-1 flex items-center gap-md ml-xs">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant w-[80px]">TSK-0919</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Resolve dependency conflict in auth module</span>
+</div>
+<div class="flex items-center gap-md opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">Yesterday</span>
+<button class="text-primary hover:text-primary-container flex items-center">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Task Chip Item 4 -->
+<div class="relative bg-surface border border-outline-variant rounded flex items-center h-[36px] px-sm cursor-pointer hover:bg-surface-container-low transition-colors group opacity-70">
+<div class="absolute left-0 top-0 bottom-0 w-[4px] bg-outline-variant rounded-l"></div>
+<div class="flex-1 flex items-center gap-md ml-xs">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant w-[80px]">TSK-0918</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate line-through">Draft Q3 preliminary architecture review</span>
+</div>
+<div class="flex items-center gap-md opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">Yesterday</span>
+<button class="text-primary hover:text-primary-container flex items-center">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Preview Panel -->
+<div class="col-span-4 h-full bg-surface-container-lowest border border-outline-variant rounded flex flex-col">
+<div class="p-sm border-b border-outline-variant shrink-0 bg-surface">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">TSK-0921</span>
+<h3 class="font-headline-md text-headline-md text-on-surface leading-tight mt-xs">Re-index primary Elasticsearch cluster shards</h3>
+</div>
+<button class="w-6 h-6 flex items-center justify-center rounded hover:bg-surface-container-high text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+</div>
+<div class="mt-sm flex gap-xs">
+<span class="px-sm py-[2px] rounded-full bg-tertiary-container text-on-tertiary font-label-sm text-label-sm">Critical</span>
+<span class="px-sm py-[2px] rounded-full border border-outline-variant text-on-surface-variant font-label-sm text-label-sm">Infra</span>
+</div>
+</div>
+<div class="p-sm flex-1 overflow-y-auto">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-sm">Activity Events</h4>
+<div class="relative pl-sm border-l border-outline-variant ml-xs space-y-md">
+<!-- Event 1 -->
+<div class="relative">
+<div class="absolute -left-[13px] top-1 w-2 h-2 rounded-full bg-surface-tint ring-2 ring-surface"></div>
+<div class="font-mono-sm text-mono-sm text-on-surface-variant">10:42 AM - System</div>
+<div class="font-body-sm text-body-sm text-on-surface mt-[2px] bg-surface-container p-xs rounded border border-outline-variant">Automated cluster rebalance initiated. Target shards: 42.</div>
+</div>
+<!-- Event 2 -->
+<div class="relative">
+<div class="absolute -left-[13px] top-1 w-2 h-2 rounded-full bg-outline ring-2 ring-surface"></div>
+<div class="font-mono-sm text-mono-sm text-on-surface-variant">09:10 AM - j.doe</div>
+<div class="font-body-sm text-body-sm text-on-surface mt-[2px]">Status changed to <span class="font-medium">Active</span>.</div>
+</div>
+<!-- Event 3 -->
+<div class="relative">
+<div class="absolute -left-[13px] top-1 w-2 h-2 rounded-full bg-outline ring-2 ring-surface"></div>
+<div class="font-mono-sm text-mono-sm text-on-surface-variant">09:05 AM - j.doe</div>
+<div class="font-body-sm text-body-sm text-on-surface mt-[2px]">Task created and assigned to Infra Team. Priority set to Critical.</div>
+</div>
+</div>
+</div>
+<div class="p-xs border-t border-outline-variant shrink-0 bg-surface flex gap-xs">
+<input class="flex-1 bg-surface-container-low border border-outline-variant rounded px-sm py-xs font-body-sm text-body-sm focus:ring-1 focus:ring-primary-container outline-none" placeholder="Add quick note..." type="text"/>
+<button class="bg-surface-container-highest hover:bg-outline-variant border border-outline-variant rounded px-sm flex items-center justify-center text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[16px]">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="fixed bottom-0 left-0 w-full h-8 flex justify-between items-center px-margin z-50 bg-surface-container-lowest border-t border-outline-variant flat no shadows">
+<div class="font-label-md text-label-md text-secondary">System Health: Operational</div>
+<div class="flex gap-md">
+<a class="font-mono-sm text-mono-sm text-on-surface-variant hover:text-primary transition-colors cursor-default" href="#">Export JSON</a>
+<a class="font-mono-sm text-mono-sm text-on-surface-variant hover:text-primary transition-colors cursor-default" href="#">Clear Cache</a>
+<a class="font-mono-sm text-mono-sm text-on-surface-variant hover:text-primary transition-colors cursor-default" href="#">Logs</a>
+</div>
+</footer>
+</body></html>
