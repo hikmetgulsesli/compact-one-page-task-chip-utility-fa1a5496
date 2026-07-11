@@ -1,0 +1,404 @@
+[
+  {
+    "screenId": "466343c357bc4e54886a94946cb6a5fb",
+    "title": "Empty and Error Recovery - Compact One Page Task Chip Utility",
+    "componentName": "EmptyAndErrorRecoveryCompactOnePageTaskChipUtility",
+    "file": "src/screens/EmptyAndErrorRecoveryCompactOnePageTaskChipUtility.tsx",
+    "buttons": 5,
+    "inputs": 0,
+    "links": 4,
+    "actions": [
+      {
+        "id": "close-1",
+        "kind": "button",
+        "label": "Close",
+        "index": 0
+      },
+      {
+        "id": "close-2",
+        "kind": "button",
+        "label": "Close",
+        "index": 1
+      },
+      {
+        "id": "create-new-task-3",
+        "kind": "button",
+        "label": "Create New Task",
+        "index": 2
+      },
+      {
+        "id": "report-issue-4",
+        "kind": "button",
+        "label": "Report Issue",
+        "index": 3
+      },
+      {
+        "id": "retry-load-5",
+        "kind": "button",
+        "label": "Retry Load",
+        "index": 4
+      },
+      {
+        "id": "clearing-filters-1",
+        "kind": "link",
+        "label": "clearing filters",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "export-json-2",
+        "kind": "link",
+        "label": "Export JSON",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "clear-cache-3",
+        "kind": "link",
+        "label": "Clear Cache",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "logs-4",
+        "kind": "link",
+        "label": "Logs",
+        "href": "#",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "screenId": "1476df0a960944c189b89dc8c8c8ad41",
+    "title": "Settings and Preferences - Compact One Page Task Chip Utility",
+    "componentName": "SettingsAndPreferencesCompactOnePageTaskChipUtility",
+    "file": "src/screens/SettingsAndPreferencesCompactOnePageTaskChipUtility.tsx",
+    "buttons": 10,
+    "inputs": 6,
+    "links": 6,
+    "actions": [
+      {
+        "id": "new-filter-1",
+        "kind": "button",
+        "label": "New Filter",
+        "index": 0
+      },
+      {
+        "id": "edit-2",
+        "kind": "button",
+        "label": "Edit",
+        "index": 1
+      },
+      {
+        "id": "delete-3",
+        "kind": "button",
+        "label": "Delete",
+        "index": 2
+      },
+      {
+        "id": "edit-4",
+        "kind": "button",
+        "label": "Edit",
+        "index": 3
+      },
+      {
+        "id": "delete-5",
+        "kind": "button",
+        "label": "Delete",
+        "index": 4
+      },
+      {
+        "id": "edit-6",
+        "kind": "button",
+        "label": "Edit",
+        "index": 5
+      },
+      {
+        "id": "delete-7",
+        "kind": "button",
+        "label": "Delete",
+        "index": 6
+      },
+      {
+        "id": "clear-cache-8",
+        "kind": "button",
+        "label": "Clear Cache",
+        "index": 7
+      },
+      {
+        "id": "reset-to-defaults-9",
+        "kind": "button",
+        "label": "Reset to Defaults",
+        "index": 8
+      },
+      {
+        "id": "save-preferences-10",
+        "kind": "button",
+        "label": "Save Preferences",
+        "index": 9
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "editor-2",
+        "kind": "link",
+        "label": "Editor",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "settings-3",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "export-json-4",
+        "kind": "link",
+        "label": "Export JSON",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "clear-cache-5",
+        "kind": "link",
+        "label": "Clear Cache",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logs-6",
+        "kind": "link",
+        "label": "Logs",
+        "href": "#",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "screenId": "532c5edb61564c999a15e256fc08f770",
+    "title": "Short Operations - Compact One Page Task Chip Utility",
+    "componentName": "ShortOperationsCompactOnePageTaskChipUtility",
+    "file": "src/screens/ShortOperationsCompactOnePageTaskChipUtility.tsx",
+    "buttons": 12,
+    "inputs": 2,
+    "links": 6,
+    "actions": [
+      {
+        "id": "notifications-1",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 0
+      },
+      {
+        "id": "account-circle-2",
+        "kind": "button",
+        "label": "Account Circle",
+        "index": 1
+      },
+      {
+        "id": "create-task-3",
+        "kind": "button",
+        "label": "Create Task",
+        "index": 2
+      },
+      {
+        "id": "status-active-4",
+        "kind": "button",
+        "label": "Status: Active",
+        "index": 3
+      },
+      {
+        "id": "priority-high-5",
+        "kind": "button",
+        "label": "Priority: High",
+        "index": 4
+      },
+      {
+        "id": "filter-list-6",
+        "kind": "button",
+        "label": "Filter List",
+        "index": 5
+      },
+      {
+        "id": "edit-7",
+        "kind": "button",
+        "label": "Edit",
+        "index": 6
+      },
+      {
+        "id": "edit-8",
+        "kind": "button",
+        "label": "Edit",
+        "index": 7
+      },
+      {
+        "id": "edit-9",
+        "kind": "button",
+        "label": "Edit",
+        "index": 8
+      },
+      {
+        "id": "edit-10",
+        "kind": "button",
+        "label": "Edit",
+        "index": 9
+      },
+      {
+        "id": "open-in-new-11",
+        "kind": "button",
+        "label": "Open In New",
+        "index": 10
+      },
+      {
+        "id": "send-12",
+        "kind": "button",
+        "label": "Send",
+        "index": 11
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "editor-2",
+        "kind": "link",
+        "label": "Editor",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "settings-3",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "export-json-4",
+        "kind": "link",
+        "label": "Export JSON",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "clear-cache-5",
+        "kind": "link",
+        "label": "Clear Cache",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logs-6",
+        "kind": "link",
+        "label": "Logs",
+        "href": "#",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "screenId": "d65414699450495dbbff9bd3946f329c",
+    "title": "Short Editor - Compact One Page Task Chip Utility",
+    "componentName": "ShortEditorCompactOnePageTaskChipUtility",
+    "file": "src/screens/ShortEditorCompactOnePageTaskChipUtility.tsx",
+    "buttons": 7,
+    "inputs": 2,
+    "links": 6,
+    "actions": [
+      {
+        "id": "account-circle-1",
+        "kind": "button",
+        "label": "Account Circle",
+        "index": 0
+      },
+      {
+        "id": "notifications-2",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 1
+      },
+      {
+        "id": "active-3",
+        "kind": "button",
+        "label": "Active",
+        "index": 2
+      },
+      {
+        "id": "done-4",
+        "kind": "button",
+        "label": "Done",
+        "index": 3
+      },
+      {
+        "id": "archive-5",
+        "kind": "button",
+        "label": "Archive",
+        "index": 4
+      },
+      {
+        "id": "cancel-6",
+        "kind": "button",
+        "label": "Cancel",
+        "index": 5
+      },
+      {
+        "id": "save-record-7",
+        "kind": "button",
+        "label": "Save Record",
+        "index": 6
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "editor-2",
+        "kind": "link",
+        "label": "Editor",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "settings-3",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "export-json-4",
+        "kind": "link",
+        "label": "Export JSON",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "clear-cache-5",
+        "kind": "link",
+        "label": "Clear Cache",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logs-6",
+        "kind": "link",
+        "label": "Logs",
+        "href": "#",
+        "index": 5
+      }
+    ]
+  }
+]
